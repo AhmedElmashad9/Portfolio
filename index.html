@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>أحمد حسن | مطور واجهات أمامية</title>
+    <meta name="description" content="مطور واجهات أمامية متخصص في React و Next.js و TypeScript." />
+    <meta name="theme-color" content="#6366f1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..900&family=Cairo:wght@300..900&family=Tajawal:wght@300..900&display=swap" rel="stylesheet" />
+    <link rel="icon" type="image/png" href="./imgs/favicon.png" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body class="font-tajawal bg-gradient-to-br from-slate-100 via-slate-50 to-slate-100 dark:from-slate-950 dark:via-slate-900 dark:to-slate-950 text-slate-900 dark:text-white transition-colors duration-300">
+    <nav id="header" role="navigation" aria-label="التنقل الرئيسي" class="fixed top-0 left-0 right-0 bg-white/95 dark:bg-slate-950/95 backdrop-blur-md z-50 border-b border-slate-200 dark:border-slate-800 shadow-sm dark:shadow-none">
+      <div class="container mx-auto px-4 md:px-8 py-5 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <div class="w-12 h-12 bg-linear-to-br from-primary to-secondary rounded-lg flex items-center justify-center" aria-hidden="true">
+            <i class="fa-solid fa-code text-white text-xl"></i>
+          </div>
+          <div class="text-2xl font-bold bg-linear-to-r from-primary to-secondary bg-clip-text text-transparent">أحمد حسن</div>
+        </div>
+        <div class="nav-links flex gap-6 md:gap-8 items-center flex-wrap" role="menubar">
+          <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg" href="#hero-section" role="menuitem">الرئيسية</a>
+          <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg" href="#about" role="menuitem">عني</a>
+          <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg" href="#portfolio" role="menuitem">الأعمال</a>
+          <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg" href="#experience" role="menuitem">الخبرة</a>
+          <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg" href="#testimonials" role="menuitem">التوصيات</a>
+          <a class="text-slate-600 dark:text-slate-300 hover:text-primary transition-colors duration-300 text-lg" href="#contact" role="menuitem">تواصل</a>
+          <button id="theme-toggle-button" class="relative w-16 h-8 bg-slate-200 dark:bg-slate-700 rounded-full transition-all duration-300 hover:ring-2 hover:ring-primary/50 focus:outline-none" aria-label="تبديل الوضع الداكن" aria-pressed="false" type="button">
+            <span class="theme-toggle-circle absolute top-1 left-1 w-6 h-6 bg-white dark:bg-slate-800 rounded-full shadow-md flex items-center justify-center transition-transform duration-300 dark:translate-x-8">
+              <i class="fa-solid fa-sun text-amber-500 text-sm transition-all duration-300 dark:opacity-0 dark:rotate-90 dark:scale-0" aria-hidden="true"></i>
+              <i class="fa-solid fa-moon text-indigo-400 text-sm absolute transition-all duration-300 opacity-0 -rotate-90 scale-0 dark:opacity-100 dark:rotate-0 dark:scale-100" aria-hidden="true"></i>
+            </span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <section id="hero-section" class="relative min-h-screen flex items-center overflow-hidden pt-28 pb-16">
+        <div class="container mx-auto px-4 md:px-8 z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div class="order-2 lg:order-1 text-center lg:text-right">
+              <h1 class="text-4xl md:text-6xl font-black mb-6 bg-gradient-to-l from-primary via-secondary to-accent bg-clip-text text-transparent">أحمد حسن</h1>
+              <p class="text-lg md:text-xl text-slate-600 dark:text-slate-400 mb-8 max-w-xl">مطور واجهات أمامية متخصص في React و Next.js و TypeScript.</p>
+              <div class="flex flex-wrap gap-4 justify-center lg:justify-start">
+                <a href="#portfolio" class="bg-gradient-to-l from-primary to-secondary px-8 py-4 rounded-2xl text-lg font-bold text-white">استكشف أعمالي</a>
+                <a href="#contact" class="bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-8 py-4 rounded-2xl text-lg font-bold">تواصل معي</a>
+              </div>
+            </div>
+            <div class="order-1 lg:order-2 flex justify-center">
+              <div class="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-primary shadow-2xl">
+                <img class="w-full h-full object-cover" src="./imgs/hero-section-img-Dsy3Av-w.webp" alt="أحمد حسن" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="py-24 px-4 md:px-8 bg-white dark:bg-slate-900/50">
+        <div class="container mx-auto max-w-7xl">
+          <h2 class="text-4xl font-black mb-6 text-center">عن أحمد حسن</h2>
+          <p class="text-lg text-slate-600 dark:text-slate-300 text-center max-w-3xl mx-auto">مطور واجهات أمامية بخبرة في بناء تطبيقات ويب حديثة وتجارب مستخدم سريعة ومتجاوبة.</p>
+        </div>
+      </section>
+
+      <section id="portfolio" class="py-24 px-4 md:px-8">
+        <div class="container mx-auto max-w-7xl">
+          <h2 class="text-4xl font-black mb-8 text-center">معرض المشاريع</h2>
+          <div class="flex justify-center gap-3 mb-10 flex-wrap" id="portfolio-filters">
+            <button class="portfolio-filter active px-6 py-2.5 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-bold" data-filter="all" aria-pressed="true" type="button">الكل</button>
+            <button class="portfolio-filter px-6 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-bold" data-filter="web" aria-pressed="false" type="button">مواقع الويب</button>
+            <button class="portfolio-filter px-6 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-bold" data-filter="app" aria-pressed="false" type="button">التطبيقات</button>
+            <button class="portfolio-filter px-6 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-bold" data-filter="design" aria-pressed="false" type="button">التصميم</button>
+            <button class="portfolio-filter px-6 py-2.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 font-bold" data-filter="ecommerce" aria-pressed="false" type="button">التجارة الإلكترونية</button>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="portfolio-grid">
+            <div class="portfolio-item bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700" data-category="web">
+              <img class="w-full h-56 object-cover" src="./imgs/portfolio-1-BqicZ04C.webp" alt="مشروع 1" />
+              <div class="p-5"><h3 class="text-xl font-bold mb-2">متجر إلكتروني</h3><p class="text-slate-500 dark:text-slate-400">منصة تجارة حديثة.</p></div>
+            </div>
+            <div class="portfolio-item bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700" data-category="app">
+              <img class="w-full h-56 object-cover" src="./imgs/portfolio-2-D0_acfF_.webp" alt="مشروع 2" />
+              <div class="p-5"><h3 class="text-xl font-bold mb-2">تطبيق مهام</h3><p class="text-slate-500 dark:text-slate-400">إدارة مهام يومية.</p></div>
+            </div>
+            <div class="portfolio-item bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700" data-category="design">
+              <img class="w-full h-56 object-cover" src="./imgs/portfolio-3-uJsBXCgl.webp" alt="مشروع 3" />
+              <div class="p-5"><h3 class="text-xl font-bold mb-2">تصميم بورتفوليو</h3><p class="text-slate-500 dark:text-slate-400">واجهات UI/UX.</p></div>
+            </div>
+            <div class="portfolio-item bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700" data-category="web">
+              <img class="w-full h-56 object-cover" src="./imgs/portfolio-4-Czusdp5K.webp" alt="مشروع 4" />
+              <div class="p-5"><h3 class="text-xl font-bold mb-2">موقع شركة</h3><p class="text-slate-500 dark:text-slate-400">موقع استشارات.</p></div>
+            </div>
+            <div class="portfolio-item bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700" data-category="app">
+              <img class="w-full h-56 object-cover" src="./imgs/portfolio-5-ChqqtI-W.webp" alt="مشروع 5" />
+              <div class="p-5"><h3 class="text-xl font-bold mb-2">لوحة تحليلات</h3><p class="text-slate-500 dark:text-slate-400">إحصائيات وتقارير.</p></div>
+            </div>
+            <div class="portfolio-item bg-white dark:bg-slate-800 rounded-2xl overflow-hidden border border-slate-200 dark:border-slate-700" data-category="ecommerce">
+              <img class="w-full h-56 object-cover" src="./imgs/portfolio-6-C9bxzsei.webp" alt="مشروع 6" />
+              <div class="p-5"><h3 class="text-xl font-bold mb-2">متجر أزياء</h3><p class="text-slate-500 dark:text-slate-400">تجربة تسوق متكاملة.</p></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="py-24 px-4 md:px-8 bg-white dark:bg-slate-900/50">
+        <div class="container mx-auto max-w-5xl">
+          <h2 class="text-4xl font-black mb-8 text-center">الخبرة العملية</h2>
+          <div class="space-y-4">
+            <div class="p-6 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700">
+              <h3 class="text-xl font-bold">مطور واجهات أمامية أول (2022 - الآن)</h3>
+              <p class="text-slate-500 dark:text-slate-400">قيادة تطوير واجهات React و Next.js.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="testimonials" class="py-24 px-4 md:px-8">
+        <div class="container mx-auto max-w-7xl">
+          <h2 class="text-4xl font-black mb-10 text-center">آراء العملاء</h2>
+          <div class="relative overflow-hidden">
+            <div id="testimonials-carousel" class="flex transition-transform duration-500 ease-in-out">
+              <div class="testimonial-card flex-shrink-0 w-full sm:w-1/2 lg:w-1/3 px-3">
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 h-full">
+                  <div class="flex items-center gap-3 mb-4"><img src="./imgs/avatar-1-BQH9KX0X.webp" alt="أحمد السعيد" class="w-12 h-12 rounded-full object-cover" /><div><h4 class="font-bold">أحمد السعيد</h4><small class="text-slate-400">مدير شركة</small></div></div>
+                  <p class="text-slate-600 dark:text-slate-300">"شغل ممتاز وسرعة في التنفيذ."</p>
+                </div>
+              </div>
+              <div class="testimonial-card flex-shrink-0 w-full sm:w-1/2 lg:w-1/3 px-3">
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 h-full">
+                  <div class="flex items-center gap-3 mb-4"><img src="./imgs/avatar-2-CyFiVXIH.webp" alt="سيف أسامة" class="w-12 h-12 rounded-full object-cover" /><div><h4 class="font-bold">سيف أسامة</h4><small class="text-slate-400">ميديا باير</small></div></div>
+                  <p class="text-slate-600 dark:text-slate-300">"النتيجة فاقت التوقعات."</p>
+                </div>
+              </div>
+              <div class="testimonial-card flex-shrink-0 w-full sm:w-1/2 lg:w-1/3 px-3">
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 h-full">
+                  <div class="flex items-center gap-3 mb-4"><img src="./imgs/avatar-3-CmoFRkys.webp" alt="خالد صلاح" class="w-12 h-12 rounded-full object-cover" /><div><h4 class="font-bold">خالد صلاح</h4><small class="text-slate-400">تطوير أعمال</small></div></div>
+                  <p class="text-slate-600 dark:text-slate-300">"تنظيم عالي وتجاوب سريع."</p>
+                </div>
+              </div>
+              <div class="testimonial-card flex-shrink-0 w-full sm:w-1/2 lg:w-1/3 px-3">
+                <div class="bg-white dark:bg-slate-800 rounded-2xl p-6 border border-slate-200 dark:border-slate-700 h-full">
+                  <div class="flex items-center gap-3 mb-4"><img src="./imgs/avatar-4-CI2X8fvY.webp" alt="أحمد الرفاعي" class="w-12 h-12 rounded-full object-cover" /><div><h4 class="font-bold">أحمد الرفاعي</h4><small class="text-slate-400">مصمم</small></div></div>
+                  <p class="text-slate-600 dark:text-slate-300">"تجربة احترافية من البداية للنهاية."</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center items-center gap-4 mt-6">
+            <button id="prev-testimonial" class="px-4 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 cursor-pointer" type="button">السابق</button>
+            <div class="flex gap-2" role="tablist">
+              <button class="carousel-indicator w-3 h-3 rounded-full bg-slate-400 cursor-pointer" data-index="0" aria-selected="true" type="button"></button>
+              <button class="carousel-indicator w-3 h-3 rounded-full bg-slate-400 cursor-pointer" data-index="1" aria-selected="false" type="button"></button>
+              <button class="carousel-indicator w-3 h-3 rounded-full bg-slate-400 cursor-pointer" data-index="2" aria-selected="false" type="button"></button>
+              <button class="carousel-indicator w-3 h-3 rounded-full bg-slate-400 cursor-pointer" data-index="3" aria-selected="false" type="button"></button>
+            </div>
+            <button id="next-testimonial" class="px-4 py-2 rounded-xl bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 cursor-pointer" type="button">التالي</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-24 px-4 md:px-8 bg-white dark:bg-slate-900/50">
+        <div class="container mx-auto max-w-3xl">
+          <h2 class="text-4xl font-black mb-8 text-center">تواصل معي</h2>
+          <form class="space-y-4 bg-slate-50 dark:bg-slate-800 p-8 rounded-2xl border border-slate-200 dark:border-slate-700">
+            <input type="text" required placeholder="الاسم الكامل" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600" />
+            <input type="email" required placeholder="البريد الإلكتروني" class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600" />
+            <textarea rows="4" required placeholder="تفاصيل المشروع..." class="w-full px-4 py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600"></textarea>
+            <button type="submit" class="w-full py-3 rounded-xl bg-gradient-to-r from-primary to-secondary text-white font-bold">ابعت الرسالة</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <button id="scroll-to-top" class="fixed left-8 bottom-8 bg-gradient-to-tr from-primary to-accent text-white w-14 h-14 rounded-full shadow-lg flex items-center justify-center transition-all duration-300 opacity-0 invisible z-50 cursor-pointer" aria-label="العودة للأعلى" type="button">
+      <i class="fa-solid fa-arrow-up text-xl"></i>
+    </button>
+
+    <button id="settings-toggle" class="fixed top-1/2 right-0 w-12 h-12 bg-white/90 dark:bg-slate-900/90 border-y border-l border-slate-200 dark:border-slate-700 rounded-l-xl flex items-center justify-center shadow-lg z-[70] cursor-pointer" style="transform: translateY(-50%)" aria-label="تخصيص المظهر" aria-expanded="false" type="button">
+      <i class="fa-solid fa-gear text-xl"></i>
+    </button>
+
+    <aside id="settings-sidebar" class="fixed top-0 right-0 h-full w-80 bg-white dark:bg-slate-900 shadow-2xl transform translate-x-full transition-transform duration-300 z-[60] border-l border-slate-200 dark:border-slate-800 p-6 flex flex-col justify-between" aria-hidden="true">
+      <div class="space-y-6">
+        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-4">
+          <h3 class="text-lg font-bold">تخصيص المظهر</h3>
+          <button id="close-settings" class="w-8 h-8 rounded-full bg-slate-100 dark:bg-slate-800 cursor-pointer" type="button"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold mb-3">نوع الخط</h4>
+          <div class="space-y-2">
+            <button class="font-option w-full p-3 rounded-xl border border-slate-200 dark:border-slate-700 text-right cursor-pointer" data-font="alexandria" type="button">Alexandria</button>
+            <button class="font-option w-full p-3 rounded-xl border border-slate-200 dark:border-slate-700 text-right cursor-pointer" data-font="tajawal" type="button">Tajawal</button>
+            <button class="font-option w-full p-3 rounded-xl border border-slate-200 dark:border-slate-700 text-right cursor-pointer" data-font="cairo" type="button">Cairo</button>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-sm font-bold mb-3">لون الثيم</h4>
+          <div class="grid grid-cols-4 gap-3" id="theme-colors-grid"></div>
+        </div>
+      </div>
+      <button id="reset-settings" class="w-full py-3 rounded-xl bg-slate-200 dark:bg-slate-800 font-bold cursor-pointer" type="button">إعادة الضبط</button>
+    </aside>
+
+    <script src="./js/index.js"></script>
+  </body>
+</html>
